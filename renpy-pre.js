@@ -268,6 +268,7 @@ Module.preRun = Module.preRun || [ ];
 
     window.presplashEnd = () => {
         presplash.remove();
+        if (window.engineStarted) engineStarted();
         cancelStatusTimeout();
         hideStatus();
     };
